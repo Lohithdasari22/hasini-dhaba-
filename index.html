@@ -1,0 +1,422 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HASNI DHABA | Restaurant Menu</title>
+<meta name="description" content="Explore the delicious menu at Hasni Dhaba.">
+<style>
+:root {
+  --green:#102b20;
+  --green2:#1c4430;
+  --red:#8d2028;
+  --gold:#d6b45c;
+  --cream:#f7efdc;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--green);
+  color:var(--cream);
+  font-family:Georgia,serif;
+}
+header{
+  text-align:center;
+  padding:65px 15px 45px;
+  background:linear-gradient(145deg,#0a1d15,#21462f);
+  border-bottom:2px solid var(--gold);
+}
+.logo{
+  font-size:clamp(35px,8vw,65px);
+  color:var(--gold);
+  letter-spacing:5px;
+  margin:0;
+  text-shadow:0 3px 15px #000;
+}
+.subtitle{
+  letter-spacing:4px;
+  font-size:12px;
+  color:#f3dfae;
+  margin-top:15px;
+}
+header p{color:#e9dcc0}
+nav{
+  position:sticky;
+  top:0;
+  z-index:5;
+  background:#10251b;
+  padding:13px;
+  text-align:center;
+  border-bottom:1px solid var(--gold);
+}
+nav a{
+  color:var(--gold);
+  text-decoration:none;
+  margin:7px 10px;
+  font-size:13px;
+  display:inline-block;
+}
+.hero{
+  text-align:center;
+  padding:45px 15px;
+}
+.hero h2{
+  color:var(--gold);
+  font-size:32px;
+  letter-spacing:3px;
+}
+.hero p{color:#d7c9a8;line-height:1.7}
+.container{
+  max-width:1150px;
+  margin:auto;
+  padding:20px;
+}
+.category{
+  margin:45px 0;
+  scroll-margin-top:90px;
+}
+.category h2{
+  color:var(--gold);
+  text-align:center;
+  font-size:25px;
+  letter-spacing:2px;
+  border-bottom:1px solid #a58b4a;
+  padding-bottom:15px;
+}
+.food-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:20px;
+}
+.food-card{
+  background:var(--cream);
+  color:#203729;
+  border-radius:12px;
+  overflow:hidden;
+  text-align:center;
+  border:1px solid var(--gold);
+  transition:.3s;
+}
+.food-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 8px 25px #0006;
+}
+.food-card img{
+  width:100%;
+  height:190px;
+  object-fit:cover;
+  display:block;
+}
+.food-card h3{
+  font-size:17px;
+  margin:13px 5px 5px;
+}
+.price{
+  color:var(--red);
+  font-size:20px;
+  font-weight:bold;
+  padding:5px 5px 15px;
+}
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+}
+.menu-item{
+  background:#173a29;
+  border:1px solid #806a38;
+  padding:14px 12px;
+  border-radius:8px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:7px;
+  min-height:75px;
+}
+.item-name{
+  font-size:14px;
+  line-height:1.5;
+}
+.item-price{
+  color:var(--gold);
+  font-weight:bold;
+  font-size:16px;
+}
+.contact{
+  text-align:center;
+  padding:45px 15px;
+  background:#193a29;
+  border-top:2px solid var(--gold);
+}
+.contact h2{color:var(--gold)}
+.contact p{line-height:1.8}
+.qr{
+  text-align:center;
+  padding:35px 15px;
+  background:#f6edd9;
+  color:#173324;
+  margin:30px auto;
+  max-width:400px;
+  border-radius:12px;
+}
+.qr h2{color:#8d2028}
+.qr img{
+  width:200px;
+  height:200px;
+  background:white;
+  padding:8px;
+}
+.qr button{
+  background:var(--red);
+  color:white;
+  border:0;
+  border-radius:6px;
+  padding:12px 20px;
+  margin-top:12px;
+  cursor:pointer;
+}
+footer{
+  text-align:center;
+  padding:20px;
+  color:var(--gold);
+  font-size:12px;
+}
+@media(max-width:550px){
+  .food-card img{height:140px}
+  .food-card h3{font-size:14px}
+  .menu-item{padding:11px 9px}
+  .item-name{font-size:13px}
+  .item-price{font-size:14px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1 class="logo">HASNI DHABA</h1>
+  <div class="subtitle">AUTHENTIC TASTE · ROYAL FLAVOUR</div>
+  <p>Welcome to our world of delicious food.</p>
+</header>
+
+<nav>
+  <a href="#menu">OUR MENU</a>
+  <a href="#starters">STARTERS</a>
+  <a href="#biryani">BIRYANI</a>
+  <a href="#contact">CONTACT</a>
+</nav>
+
+<section class="hero">
+  <h2>OUR MENU</h2>
+  <p>Fresh ingredients. Rich flavours.<br>
+  Made with passion and served with love.</p>
+</section>
+
+<main class="container" id="menu">
+
+<section class="category" id="starters">
+<h2>✦ VEG STARTERS ✦</h2>
+
+<div class="food-grid">
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=85" alt="Veg Manchuria">
+<h3>Veg Manchuria</h3>
+<div class="price">₹150</div>
+</div>
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=85" alt="Paneer Manchuria">
+<h3>Paneer Manchuria</h3>
+<div class="price">₹190</div>
+</div>
+</div>
+
+<div class="menu-grid" id="veg-starters"></div>
+</section>
+
+<section class="category">
+<h2>✦ EGG ITEMS ✦</h2>
+<div class="menu-grid" id="egg"></div>
+</section>
+
+<section class="category">
+<h2>✦ VEG CURRIES ✦</h2>
+<div class="menu-grid" id="veg-curries"></div>
+</section>
+
+<section class="category">
+<h2>✦ NON-VEG CURRIES ✦</h2>
+<div class="menu-grid" id="nonveg-curries"></div>
+</section>
+
+<section class="category">
+<h2>✦ NON-VEG STARTERS ✦</h2>
+<div class="menu-grid" id="nonveg-starters"></div>
+</section>
+
+<section class="category">
+<h2>✦ FISH STARTERS ✦</h2>
+<div class="menu-grid" id="fish"></div>
+</section>
+
+<section class="category">
+<h2>✦ PRAWN STARTERS ✦</h2>
+<div class="menu-grid" id="prawn"></div>
+</section>
+
+<section class="category" id="biryani">
+<h2>✦ NON-VEG BIRYANIS ✦</h2>
+<div class="menu-grid" id="biryani-items"></div>
+</section>
+
+<section class="category">
+<h2>✦ NON-VEG FRIED RICE (RED / FULL) ✦</h2>
+<div class="menu-grid" id="red-rice"></div>
+</section>
+
+<section class="category">
+<h2>✦ FRIED RICE (NORMAL RICE) ✦</h2>
+<div class="menu-grid" id="normal-rice"></div>
+</section>
+
+<section class="category">
+<h2>✦ VEG FRIED RICE ✦</h2>
+<div class="menu-grid" id="veg-rice"></div>
+</section>
+
+</main>
+
+<section class="contact" id="contact">
+<h2>CONTACT HASNI DHABA</h2>
+<p>For orders and enquiries</p>
+<p id="phone">Contact number will be added soon.</p>
+</section>
+
+<div class="qr">
+<h2>SCAN OUR QR CODE</h2>
+<p>Scan to explore the Hasni Dhaba menu.</p>
+<img id="qrImage" alt="Website QR Code">
+<br>
+<button onclick="downloadQR()">Download QR Code</button>
+</div>
+
+<footer>
+© 2026 HASNI DHABA · ALL RIGHTS RESERVED
+</footer>
+
+<script>
+const menus = {
+"veg-starters":[
+["Chilli Paneer","200"],["Paneer 65","200"],
+["Mushroom Manchuria","180"],["Chilli Mushroom","190"],
+["Mushroom 65","200"],["Pepper Mushroom","200"],
+["Mushroom Fry","200"],["Kaju Fry","230"],
+["Crispy Corn","180"]
+],
+"egg":[
+["Egg Bhurji","130"],["Egg Keema","130"],
+["Boiled Egg (2 Pieces)","50"],["Chilli Egg","160"],
+["Egg Manchuria","150"]
+],
+"veg-curries":[
+["Mixed Veg Curry","160"],["Paneer Curry","180"],
+["Kadai Paneer","180"],["Kaju Paneer","220"],
+["Kaju Paneer Masala","220"],["Paneer Butter Masala","220"],
+["Kaju Masala","220"],["Methi Chaman Curry","180"],
+["Mushroom Curry","200"],["Kaju Mushroom Curry","220"],
+["Kaju Tomato","200"],["Kaju Capsicum","200"]
+],
+"nonveg-curries":[
+["Chicken Bone Curry","160"],["Chicken Boneless Curry","220"],
+["Butter Chicken Curry","230"],["Kadai Chicken","230"],
+["Chicken Bone Masala","230"],["Chicken Maharaja","240"],
+["Kaju Chicken Curry","250"],["Punjabi Chicken Curry","240"],
+["Mixed Non-Veg Curry (Chicken, Prawn, Fish, Mutton)","300"],
+["Mutton Curry","320"],["Prawn Curry","240"]
+],
+"nonveg-starters":[
+["Chicken Lollipop (4/6 Pieces)","200/280"],
+["Chilli Wings (10 Pieces)","200"],
+["Chicken Manchuria","220"],["Chilli Chicken","220"],
+["Chicken 65","230"],["R.R. Chicken","240"],
+["Lemon Chicken","240"],["Pepper Chicken","230"],
+["Kaju Nut Chicken","260"],["Dragon Chicken","240"],
+["Chicken Majestic","240"],["Chicken 555","240"],
+["Chicken Boneless Fry","230"],["Chicken Bone Fry","180"],
+["Chicken Bone Roast","190"],["Chicken Joint Roast","120"],
+["Kousu Pitta Fry (1 Piece)","120"],["Mutton Fry","300"],
+["Alla Vaddin Chicken (Spicy)","260"],["Crispy Chicken","240"]
+],
+"fish":[
+["Apollo Fish Fry","200"],["Apollo Fish Roast","180"],
+["Chilli Fish","180"],["Fish Fry (2 Pieces, Bone)","150"]
+],
+"prawn":[
+["Prawn Fry","230"],["Chilli Prawn","250"],
+["Loose Prawn","220"],["Prawn 65","220"],
+["Prawn Manchuria","230"],["Mutton Fry","320"]
+],
+"biryani-items":[
+["Dum Biryani","200/300"],["Fry Piece Biryani","190/290"],
+["Apollo Fish Biryani","220/300"],["Moghalai Biryani","230/330"],
+["Prawns Biryani","230/340"],["S.P. Prawns Biryani","250/360"],
+["Mixed Biryani (Chicken, Fish, Prawn, Mutton)","420"],
+["Mixed Moghalai (Chicken, Fish, Prawn, Egg)","280/400"],
+["Mutton Biryani","300/430"],["Mutton Moghalai","320/450"],
+["Kollipara Biryani (4 Pieces)","320"],
+["Egg Biryani (2 Eggs)","180"],["Plain Biryani","120"]
+],
+"red-rice":[
+["Egg Fried Rice","120/200"],["Chicken Fried Rice","180/250"],
+["S.P. Chicken Fried Rice","220/320"],
+["Prawn Fried Rice","200/300"],
+["S.P. Prawn Fried Rice","250/350"],
+["Apollo Fish Fried Rice","200/280"],
+["Mixed Fried Rice (Chicken, Fish, Prawn)","260/360"]
+],
+"normal-rice":[
+["Veg Fried Rice","80"],["Egg Fried Rice","100"],
+["Chicken Fried Rice","160"],["Prawn Fried Rice","180"],
+["Mixed Fried Rice (Chicken, Fish, Prawn)","230"],
+["Apollo Fish Fried Rice","180"],
+["S.P. Prawn Fried Rice","220/300"],
+["S.P. Mushroom Fried Rice","200/280"]
+],
+"veg-rice":[
+["Veg Fried Rice","100/160"],["S.P. Veg Fried Rice","180/250"],
+["Kaju Fried Rice","190/280"],["Paneer Fried Rice","180/260"],
+["Mushroom Fried Rice","160/240"],
+["Mixed Veg Fried Rice (Kaju, Paneer, Mushroom)","200/300"]
+]
+};
+
+Object.entries(menus).forEach(([id,items])=>{
+ const container=document.getElementById(id);
+ items.forEach(([name,price])=>{
+  const item=document.createElement("div");
+  item.className="menu-item";
+  const n=document.createElement("div");
+  n.className="item-name";
+  n.textContent=name;
+  const p=document.createElement("div");
+  p.className="item-price";
+  p.textContent="₹"+price;
+  item.append(n,p);
+  container.appendChild(item);
+ });
+});
+
+// QR code points to the current published website.
+const siteURL=window.location.href.split("#")[0];
+const qrURL="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data="+encodeURIComponent(siteURL);
+document.getElementById("qrImage").src=qrURL;
+
+function downloadQR(){
+ const link=document.createElement("a");
+ link.href=qrURL;
+ link.download="Hasni-Dhaba-QR.png";
+ link.target="_blank";
+ link.click();
+}
+</script>
+</body>
+</html>
